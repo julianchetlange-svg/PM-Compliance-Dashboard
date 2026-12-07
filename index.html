@@ -68,39 +68,51 @@ input::placeholder{color:#8A9E8A}
 <div id="app"></div>
 <script>
 const DATA=[
-{"store": "450 McCoys Millworks", "region": "Distribution / Millwork", "asset": "699008", "cls": "Truck", "type": "12' Slide Flatbed", "lastDate": "02/04/2026", "daysSince": 306, "interval": 150, "overdue": 156, "hasOpenWO": true, "openWO": "774564"},
-{"store": "072 Paris", "region": "Region 01", "asset": "381082", "cls": "Forklift", "type": "8K Yard Forklift", "lastDate": "04/23/2026", "daysSince": 228, "interval": 150, "overdue": 78, "hasOpenWO": true, "openWO": "727010"},
 {"store": "359 Burnet Reload", "region": "Distribution / Millwork", "asset": "531001", "cls": "Trailer", "type": "Flatbed Trailer", "lastDate": "05/22/2026", "daysSince": 199, "interval": 150, "overdue": 49, "hasOpenWO": true, "openWO": "751144"},
 {"store": "070 San Marcos", "region": "Region 07", "asset": "212021", "cls": "Trailer", "type": "Open Air Trailer", "lastDate": "05/27/2026", "daysSince": 194, "interval": 150, "overdue": 44, "hasOpenWO": true, "openWO": "780155"},
-{"store": "006 Bastrop", "region": "Region 08", "asset": "699018", "cls": "Truck", "type": "20' Slide Flatbed", "lastDate": "07/31/2026", "daysSince": 129, "interval": 90, "overdue": 39, "hasOpenWO": true, "openWO": "759031"},
-{"store": "052 Cleburne", "region": "Region 02", "asset": "13065", "cls": "Trailer", "type": "Flatbed Trailer", "lastDate": "06/01/2026", "daysSince": 189, "interval": 150, "overdue": 39, "hasOpenWO": true, "openWO": "759028"},
-{"store": "098 Cleveland", "region": "Region 03", "asset": "242005", "cls": "TMFL", "type": "Truck Mounted Forklift", "lastDate": "06/01/2026", "daysSince": 189, "interval": 150, "overdue": 39, "hasOpenWO": true, "openWO": "767210"},
-{"store": "067 Terrell", "region": "Region 02", "asset": "486007", "cls": "Trailer", "type": "Flatbed Trailer", "lastDate": "06/02/2026", "daysSince": 188, "interval": 150, "overdue": 38, "hasOpenWO": true, "openWO": "760390"},
 {"store": "111 Floresville", "region": "Region 07", "asset": "210003", "cls": "Trailer", "type": "Open Air Trailer", "lastDate": "06/03/2026", "daysSince": 187, "interval": 150, "overdue": 37, "hasOpenWO": true, "openWO": "785048"},
-{"store": "050 SC San Antonio", "region": "Region 07", "asset": "243007", "cls": "TMFL", "type": "Truck Mounted Forklift", "lastDate": "06/04/2026", "daysSince": 186, "interval": 150, "overdue": 36, "hasOpenWO": true, "openWO": "762388"},
-{"store": "356 Midland Distribution Center", "region": "Distribution / Millwork", "asset": "379014", "cls": "Ancillary Fleet", "type": "Light Tower", "lastDate": "06/08/2026", "daysSince": 182, "interval": 150, "overdue": 32, "hasOpenWO": true, "openWO": "764963"},
-{"store": "057 Tomball", "region": "Region 03", "asset": "696016", "cls": "Truck", "type": "20' Slide Flatbed", "lastDate": "08/12/2026", "daysSince": 117, "interval": 90, "overdue": 27, "hasOpenWO": true, "openWO": "768525"},
+{"store": "735 Fleet", "region": "Headquarters", "asset": "210004", "cls": "Trailer", "type": "Open Air Trailer", "lastDate": "06/05/2026", "daysSince": 185, "interval": 150, "overdue": 35, "hasOpenWO": true, "openWO": "786345"},
 {"store": "066 Alice", "region": "Region 04", "asset": "698016", "cls": "Truck", "type": "20' Slide Flatbed", "lastDate": "08/13/2026", "daysSince": 116, "interval": 90, "overdue": 26, "hasOpenWO": true, "openWO": "769615"},
-{"store": "001 Galveston", "region": "Region 03", "asset": "697029", "cls": "Truck", "type": "20' Slide Flatbed", "lastDate": "08/15/2026", "daysSince": 114, "interval": 90, "overdue": 24, "hasOpenWO": true, "openWO": "772306"},
-{"store": "004 League City", "region": "Region 03", "asset": "754028", "cls": "Truck", "type": "24' TA Flatbed", "lastDate": "06/16/2026", "daysSince": 174, "interval": 150, "overdue": 24, "hasOpenWO": true, "openWO": "772304"},
-{"store": "096 El Campo", "region": "Region 04", "asset": "697032", "cls": "Truck", "type": "20' Slide Flatbed", "lastDate": "08/15/2026", "daysSince": 114, "interval": 90, "overdue": 24, "hasOpenWO": true, "openWO": "772305"},
-{"store": "450 McCoys Millworks", "region": "Distribution / Millwork", "asset": "749017", "cls": "Truck", "type": "Tractor TA", "lastDate": "06/16/2026", "daysSince": 174, "interval": 150, "overdue": 24, "hasOpenWO": true, "openWO": "770902"},
-{"store": "038 Rosenberg", "region": "Region 03", "asset": "694006", "cls": "Truck", "type": "20' Slide Flatbed", "lastDate": "06/17/2026", "daysSince": 173, "interval": 150, "overdue": 23, "hasOpenWO": true, "openWO": "773211"},
-{"store": "043 Huntsville", "region": "Region 01", "asset": "753038", "cls": "Truck", "type": "24' TA Flatbed", "lastDate": "06/17/2026", "daysSince": 173, "interval": 150, "overdue": 23, "hasOpenWO": true, "openWO": "773214"},
-{"store": "101 Universal City", "region": "Region 07", "asset": "694014", "cls": "Truck", "type": "20' Slide Flatbed", "lastDate": "06/17/2026", "daysSince": 173, "interval": 150, "overdue": 23, "hasOpenWO": true, "openWO": "773212"},
-{"store": "101 Universal City", "region": "Region 07", "asset": "753020", "cls": "Truck", "type": "24' TA Flatbed", "lastDate": "06/17/2026", "daysSince": 173, "interval": 150, "overdue": 23, "hasOpenWO": true, "openWO": "773215"},
+{"store": "043 Huntsville", "region": "Region 01", "asset": "212009", "cls": "Trailer", "type": "Open Air Trailer", "lastDate": "06/17/2026", "daysSince": 173, "interval": 150, "overdue": 23, "hasOpenWO": true, "openWO": "795268"},
 {"store": "027 SE San Antonio", "region": "Region 07", "asset": "246016", "cls": "TMFL", "type": "Truck Mounted Forklift", "lastDate": "06/18/2026", "daysSince": 172, "interval": 150, "overdue": 22, "hasOpenWO": true, "openWO": "774175"},
 {"store": "047 Waco", "region": "Region 02", "asset": "241007", "cls": "TMFL", "type": "Truck Mounted Forklift", "lastDate": "06/18/2026", "daysSince": 172, "interval": 150, "overdue": 22, "hasOpenWO": true, "openWO": "774172"},
-{"store": "050 SC San Antonio", "region": "Region 07", "asset": "246008", "cls": "TMFL", "type": "Truck Mounted Forklift", "lastDate": "06/18/2026", "daysSince": 172, "interval": 150, "overdue": 22, "hasOpenWO": true, "openWO": "774174"},
-{"store": "109 Aransas Pass", "region": "Region 04", "asset": "698015", "cls": "Truck", "type": "20' Slide Flatbed", "lastDate": "08/17/2026", "daysSince": 112, "interval": 90, "overdue": 22, "hasOpenWO": true, "openWO": "774178"},
-{"store": "353 Dayton Distribution", "region": "Distribution / Millwork", "asset": "483007", "cls": "Trailer", "type": "Flatbed Trailer", "lastDate": "06/18/2026", "daysSince": 172, "interval": 150, "overdue": 22, "hasOpenWO": true, "openWO": "774176"}
+{"store": "025 NW San Antonio", "region": "Region 07", "asset": "756017", "cls": "Truck", "type": "24' TA Flatbed", "lastDate": "06/19/2026", "daysSince": 171, "interval": 150, "overdue": 21, "hasOpenWO": true, "openWO": "774565"},
+{"store": "053 Taylor", "region": "Region 08", "asset": "212018", "cls": "Trailer", "type": "Open Air Trailer", "lastDate": "06/22/2026", "daysSince": 168, "interval": 150, "overdue": 18, "hasOpenWO": true, "openWO": "799354"},
+{"store": "067 Terrell", "region": "Region 02", "asset": "212017", "cls": "Trailer", "type": "Open Air Trailer", "lastDate": "06/22/2026", "daysSince": 168, "interval": 150, "overdue": 18, "hasOpenWO": true, "openWO": "799353"},
+{"store": "069 Austin 290 West", "region": "Region 08", "asset": "211018", "cls": "Trailer", "type": "Open Air Trailer", "lastDate": "06/22/2026", "daysSince": 168, "interval": 150, "overdue": 18, "hasOpenWO": true, "openWO": "799351"},
+{"store": "072 Paris", "region": "Region 01", "asset": "757012", "cls": "Truck", "type": "24' TA Flatbed", "lastDate": "06/22/2026", "daysSince": 168, "interval": 150, "overdue": 18, "hasOpenWO": true, "openWO": "777049"},
+{"store": "117 Liberty Hill", "region": "Region 08", "asset": "212020", "cls": "Trailer", "type": "Open Air Trailer", "lastDate": "06/22/2026", "daysSince": 168, "interval": 150, "overdue": 18, "hasOpenWO": true, "openWO": "799352"},
+{"store": "116 Bay City", "region": "Region 04", "asset": "242006", "cls": "TMFL", "type": "Truck Mounted Forklift", "lastDate": "06/23/2026", "daysSince": 167, "interval": 150, "overdue": 17, "hasOpenWO": true, "openWO": "778008"},
+{"store": "047 Waco", "region": "Region 02", "asset": "384092", "cls": "Forklift", "type": "8K Yard Forklift", "lastDate": "06/24/2026", "daysSince": 166, "interval": 150, "overdue": 16, "hasOpenWO": true, "openWO": "777043"},
+{"store": "011 South Austin", "region": "Region 08", "asset": "755024", "cls": "Truck", "type": "24' TA Flatbed", "lastDate": "06/25/2026", "daysSince": 165, "interval": 150, "overdue": 15, "hasOpenWO": true, "openWO": "779798"},
+{"store": "032 Palestine", "region": "Region 01", "asset": "752001", "cls": "Truck", "type": "24' TA Flatbed", "lastDate": "06/25/2026", "daysSince": 165, "interval": 150, "overdue": 15, "hasOpenWO": true, "openWO": "779796"},
+{"store": "084 Hobbs", "region": "Region 06", "asset": "247021", "cls": "TMFL", "type": "Truck Mounted Forklift", "lastDate": "06/25/2026", "daysSince": 165, "interval": 150, "overdue": 15, "hasOpenWO": true, "openWO": "779789"},
+{"store": "016 New Braunfels", "region": "Region 07", "asset": "242010", "cls": "TMFL", "type": "Truck Mounted Forklift", "lastDate": "06/29/2026", "daysSince": 161, "interval": 150, "overdue": 11, "hasOpenWO": true, "openWO": "782304"},
+{"store": "016 New Braunfels", "region": "Region 07", "asset": "245040", "cls": "TMFL", "type": "Truck Mounted Forklift", "lastDate": "06/29/2026", "daysSince": 161, "interval": 150, "overdue": 11, "hasOpenWO": true, "openWO": "782302"},
+{"store": "735 Fleet", "region": "Headquarters", "asset": "750002", "cls": "Truck", "type": "24' TA Flatbed", "lastDate": "06/29/2026", "daysSince": 161, "interval": 150, "overdue": 11, "hasOpenWO": true, "openWO": "782308"},
+{"store": "062 Austin Manchaca", "region": "Region 08", "asset": "750041", "cls": "Truck", "type": "24' TA Flatbed", "lastDate": "06/30/2026", "daysSince": 160, "interval": 150, "overdue": 10, "hasOpenWO": true, "openWO": "783259"},
+{"store": "066 Alice", "region": "Region 04", "asset": "750029", "cls": "Truck", "type": "24' TA Flatbed", "lastDate": "06/30/2026", "daysSince": 160, "interval": 150, "overdue": 10, "hasOpenWO": true, "openWO": "783258"},
+{"store": "025 NW San Antonio", "region": "Region 07", "asset": "382014", "cls": "Forklift", "type": "6K Yard Forklift", "lastDate": "07/01/2026", "daysSince": 159, "interval": 150, "overdue": 9, "hasOpenWO": true, "openWO": "783869"},
+{"store": "450 McCoys Millworks", "region": "Distribution / Millwork", "asset": "754040", "cls": "Truck", "type": "Tractor TA", "lastDate": "07/01/2026", "daysSince": 159, "interval": 150, "overdue": 9, "hasOpenWO": true, "openWO": "783876"},
+{"store": "018 Abilene", "region": "Region 02", "asset": "747003", "cls": "Truck", "type": "Tractor TA", "lastDate": "07/03/2026", "daysSince": 157, "interval": 150, "overdue": 7, "hasOpenWO": true, "openWO": "785051"},
+{"store": "450 McCoys Millworks", "region": "Distribution / Millwork", "asset": "698020", "cls": "Truck", "type": "24' Van Body", "lastDate": "07/03/2026", "daysSince": 157, "interval": 150, "overdue": 7, "hasOpenWO": true, "openWO": "785049"},
+{"store": "117 Liberty Hill", "region": "Region 08", "asset": "697015", "cls": "Truck", "type": "20' Slide Flatbed", "lastDate": "09/02/2026", "daysSince": 96, "interval": 90, "overdue": 6, "hasOpenWO": true, "openWO": "785095"},
+{"store": "067 Terrell", "region": "Region 02", "asset": "697014", "cls": "Truck", "type": "20' Slide Flatbed", "lastDate": "09/03/2026", "daysSince": 95, "interval": 90, "overdue": 5, "hasOpenWO": true, "openWO": "786346"},
+{"store": "083 Duncan", "region": "Region 02", "asset": "750016", "cls": "Truck", "type": "Tractor TA", "lastDate": "07/06/2026", "daysSince": 154, "interval": 150, "overdue": 4, "hasOpenWO": true, "openWO": "787315"},
+{"store": "016 New Braunfels", "region": "Region 07", "asset": "757003", "cls": "Truck", "type": "24' TA Flatbed", "lastDate": "07/07/2026", "daysSince": 153, "interval": 150, "overdue": 3, "hasOpenWO": true, "openWO": "788431"},
+{"store": "086 Alpine", "region": "Region 06", "asset": "694015", "cls": "Truck", "type": "20' Slide Flatbed", "lastDate": "07/08/2026", "daysSince": 152, "interval": 150, "overdue": 2, "hasOpenWO": true, "openWO": "789448"},
+{"store": "016 New Braunfels", "region": "Region 07", "asset": "242003", "cls": "TMFL", "type": "Truck Mounted Forklift", "lastDate": "07/09/2026", "daysSince": 151, "interval": 150, "overdue": 1, "hasOpenWO": true, "openWO": "782297"},
+{"store": "016 New Braunfels", "region": "Region 07", "asset": "245020", "cls": "TMFL", "type": "Truck Mounted Forklift", "lastDate": "07/09/2026", "daysSince": 151, "interval": 150, "overdue": 1, "hasOpenWO": true, "openWO": "782305"},
+{"store": "070 San Marcos", "region": "Region 07", "asset": "755014", "cls": "Truck", "type": "24' TA Flatbed", "lastDate": "07/09/2026", "daysSince": 151, "interval": 150, "overdue": 1, "hasOpenWO": true, "openWO": "790701"},
+{"store": "356 Midland Distribution Center", "region": "Distribution / Millwork", "asset": "532010", "cls": "Trailer", "type": "Flatbed Trailer", "lastDate": "07/09/2026", "daysSince": 151, "interval": 150, "overdue": 1, "hasOpenWO": true, "openWO": "790698"},
+{"store": "356 Midland Distribution Center", "region": "Distribution / Millwork", "asset": "534003", "cls": "Trailer", "type": "Flatbed Trailer", "lastDate": "07/09/2026", "daysSince": 151, "interval": 150, "overdue": 1, "hasOpenWO": true, "openWO": "790699"}
 ];
 
-const FLEET={Truck:380,Forklift:484,TMFL:205,Trailer:224,"Ancillary Fleet":13,"LD Vehicle":111};
+const FLEET={Truck:379,Forklift:483,TMFL:204,Trailer:224,"Ancillary Fleet":13,"LD Vehicle":109};
 const TOTAL_FLEET=Object.values(FLEET).reduce((a,b)=>a+b,0);
 const MAXOV=Math.max(...DATA.map(r=>r.overdue));
 const REGION_ORDER=["Region 01","Region 02","Region 03","Region 04","Region 05","Region 06","Region 07","Region 08","Distribution / Millwork","Headquarters"];
-const PRIOR={total:26,crit:1,noWO:0,avg:29,worst:149};
+const PRIOR={total:39,crit:0,noWO:0,avg:11,worst:42};
 const TREND=[
 {date:"05/19/2026",total:73,crit:6,noWO:16,avg:32,worst:175,fleet:1525},
 {date:"05/25/2026",total:67,crit:6,noWO:15,avg:32,worst:206,fleet:1525},
@@ -128,9 +140,9 @@ const TREND=[
 {date:"11/02/2026",total:24,crit:1,noWO:0,avg:17,worst:121,fleet:1457},
 {date:"11/09/2026",total:28,crit:1,noWO:0,avg:21,worst:128,fleet:1458},
 {date:"11/16/2026",total:26,crit:1,noWO:0,avg:15,worst:135,fleet:1458},
-{date:"11/23/2026",total:26,crit:1,noWO:0,avg:22,worst:142,fleet:1459},
-{date:"11/30/2026",total:26,crit:1,noWO:0,avg:29,worst:149,fleet:1459},
-{date:"12/07/2026",total:26,crit:1,noWO:0,avg:36,worst:156,fleet:1417}
+{date:"11/23/2026",total:42,crit:0,noWO:0,avg:9,worst:35,fleet:1414},
+{date:"11/30/2026",total:39,crit:0,noWO:0,avg:11,worst:42,fleet:1414},
+{date:"12/07/2026",total:38,crit:0,noWO:0,avg:15,worst:49,fleet:1412}
 ];
 const RC={"Region 01":"#1B6B2A","Region 02":"#2D8B3E","Region 03":"#D4A017","Region 04":"#3A9E50","Region 05":"#8B6914","Region 06":"#14522A","Region 07":"#6B8E23","Region 08":"#228B22","Distribution / Millwork":"#5C715C",Headquarters:"#4A7C59"};
 const CC={Truck:"#1B6B2A",Trailer:"#D4A017",TMFL:"#14522A","LD Vehicle":"#6B8E23",Forklift:"#B8860B"};
