@@ -108,7 +108,7 @@ const DATA=[
 {"store": "356 Midland Distribution Center", "region": "Distribution / Millwork", "asset": "534003", "cls": "Trailer", "type": "Flatbed Trailer", "lastDate": "07/09/2026", "daysSince": 151, "interval": 150, "overdue": 1, "hasOpenWO": true, "openWO": "790699"}
 ];
 
-const FLEET={Truck:379,Forklift:483,TMFL:204,Trailer:224,"Ancillary Fleet":13,"LD Vehicle":109};
+const FLEET={Truck:396,Forklift:483,TMFL:220,Trailer:231,"Ancillary Fleet":13,"LD Vehicle":111};
 const TOTAL_FLEET=Object.values(FLEET).reduce((a,b)=>a+b,0);
 const MAXOV=Math.max(...DATA.map(r=>r.overdue));
 const REGION_ORDER=["Region 01","Region 02","Region 03","Region 04","Region 05","Region 06","Region 07","Region 08","Distribution / Millwork","Headquarters"];
@@ -140,9 +140,9 @@ const TREND=[
 {date:"11/02/2026",total:24,crit:1,noWO:0,avg:17,worst:121,fleet:1457},
 {date:"11/09/2026",total:28,crit:1,noWO:0,avg:21,worst:128,fleet:1458},
 {date:"11/16/2026",total:26,crit:1,noWO:0,avg:15,worst:135,fleet:1458},
-{date:"11/23/2026",total:42,crit:0,noWO:0,avg:9,worst:35,fleet:1414},
-{date:"11/30/2026",total:39,crit:0,noWO:0,avg:11,worst:42,fleet:1414},
-{date:"12/07/2026",total:38,crit:0,noWO:0,avg:15,worst:49,fleet:1412}
+{date:"11/23/2026",total:42,crit:0,noWO:0,avg:9,worst:35,fleet:1456},
+{date:"11/30/2026",total:39,crit:0,noWO:0,avg:11,worst:42,fleet:1456},
+{date:"12/07/2026",total:38,crit:0,noWO:0,avg:15,worst:49,fleet:1454}
 ];
 const RC={"Region 01":"#1B6B2A","Region 02":"#2D8B3E","Region 03":"#D4A017","Region 04":"#3A9E50","Region 05":"#8B6914","Region 06":"#14522A","Region 07":"#6B8E23","Region 08":"#228B22","Distribution / Millwork":"#5C715C",Headquarters:"#4A7C59"};
 const CC={Truck:"#1B6B2A",Trailer:"#D4A017",TMFL:"#14522A","LD Vehicle":"#6B8E23",Forklift:"#B8860B"};
